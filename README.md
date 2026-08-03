@@ -83,5 +83,5 @@ An intelligent operating system for modern campuses — combines an AI campus as
 <br/>
 <i>Pink laptop cover, ruthless code reviews. 🎀</i>
 <br/><br/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A0FF,100:FFB6E1&height=100&section=footer"/>
+
 </div>
