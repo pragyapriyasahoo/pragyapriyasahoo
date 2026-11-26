@@ -1,87 +1,56 @@
-<h1 align="center">Hey, I am Pragya Priya Sahoo</h1>
+<h1 align="center">Hey, I am Pragya Priya Sahoo 🎀</h1> <div align="center"> <a href="https://www.linkedin.com/in/pragya-priya-sahoo-914620337/"> <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=800&color=D291BC&center=true&vCenter=true&width=550&lines=Builder+%7C+Explorer+%7C+Problem-Solver;3rd+Year+CSE+%40+PSIT+Kanpur;Building+AI+that+actually+remembers+you" alt="Typing SVG" /> </a> </div> <br/>
+🎀 About Me
 
-<div align="center">
+I'm a Computer Science undergraduate at PSIT Kanpur and an AI Engineer at VOIKES Technologies Pvt. Ltd. I work on LLM-powered conversational AI, RAG pipelines, and NLP, and I'm building toward real-world industry experience where I can ship AI that genuinely helps people.
 
-
-
-<a href="https://www.linkedin.com/in/pragya-priya-sahoo-914620337/">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=800&color=D291BC&center=true&vCenter=true&width=550&lines=Builder+%7C+Explorer+%7C+Problem-Solver;3rd+Year+CSE+%40+PSIT+Kanpur;Building+AI+that+actually+remembers+you" alt="Typing SVG" />
-</a>
-
-</div>
+I enjoy taking ideas from research to working product: designing the pipeline, building the backend and web portal, and learning something new with every project. 🌸
 
 <br/>
+🌸 Flagship Builds
+<table> <tr> <td width="50%">
+🧠 VOKA
 
-## 🎀 About Me
+AI healthcare companion for elderly and vulnerable users, featuring voice assistance, medication reminders, fall detection, and emergency alerts. 📜 Patent application filed (App No. 202611024414) 🤝 Tested with Sandesh Foundation NGO, Unnao
 
-I'm a Computer Science undergraduate and startup co-founder building AI-driven products across conversational AI, NLP, and computer vision. As Co-Founder & COO of VOIKES Technologies, I lead product strategy for assistive-tech built to genuinely help people — from elderly users to the hearing impaired.
+</td> <td width="50%">
+👓 VOXLENS
 
-I like owning things end-to-end: from architecture to a patent filing to the pitch deck. I run on curiosity, a filed patent, a couple of hackathon wins, and — not gonna lie — a fair bit of Coca-Cola and fries. 🍟🥤
+Smart glasses with real-time captioning on an OLED display, built to make conversations more accessible for people with hearing impairments. 🎯 81.25% language recognition accuracy in testing
 
-<br/>
+</td> </tr> <tr> <td width="50%">
+⚖️ NYAY AI
 
-## 🌸 Flagship Builds
+A Hindi-language RAG assistant for consumer and tenant rights, with citation-grounded answers and legal-draft generation.
 
-<table>
-<tr>
-<td width="50%">
-
-### 🧠 VOKA
-AI companion platform with **persistent memory**, built for elderly and differently-abled users — real-time voice interaction, fall-detection, and emotionally adaptive conversations.
-**Patent filed** 📜 (App No. 202611024414) 🏆 **Winner — ProTech 2025** **SIH Waitlist** 
-
-</td>
-<td width="50%">
-
-### 👓 VOXLENS
-Smart glasses that turn **speech into text** in real time for the hearing impaired.
-🏆 **Winner — TechExpo 2025**
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 📸 TrackED
-Facial-recognition attendance system, **live and deployed** at PSIT.
-
-
-</td>
-<td width="50%">
-
-### 💄 Myra <img src="https://img.shields.io/badge/status-building-ff69b4?style=flat-square"/>
-A personal fashion assistant (Android app) — outfit suggestions, packing help, and it remembers every fit you've worn.
-</td> </tr> <tr> <td colspan="2">
-🏫 CampusMind AI
-
-An intelligent operating system for modern campuses — combines an AI campus assistant, digital twin, campus intelligence dashboard, smart navigation, and predictive maintenance in one platform. Stack: Next.js · React · TypeScript · Tailwind CSS · Leaflet · Firebase · Groq AI
-
+</td> <td width="50%">
+🏆 Achievements
+250+ problems solved on LeetCode
+⭐ 4-star in C++, 3-star in Python and SQL on HackerRank
+📰 VOKA and VOXLENS featured in Dainik Jagran, Amar Ujala, and Hindustan
 </td> </tr> </table> <br/>
+🛠️ Skills
 
-## 🛠️ Skills
+Languages: Python · C · C++ · SQL · JavaScript
 
-**Languages:** C · C++ (OOP) · Python · Java · SQL · HTML · CSS
+Frontend & Backend: HTML · CSS · React · Node.js · Express.js · FastAPI
 
-**Libraries & Tools:** NumPy · Pandas · Matplotlib · Seaborn · Scikit-learn · NLTK · Jupyter Notebook · Git & GitHub
+Databases: MySQL · MongoDB · Vector Databases
 
-**Data Science & ML:** EDA · Data Cleaning & Preprocessing · Statistical Analysis · Decision Tree Classification · Feature Engineering · Data Visualization · Sentiment Analysis (VADER)
+AI & Machine Learning: Machine Learning · Deep Learning · Transformers · NLP · LLMs · Generative AI · RAG · Embeddings
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,git,github,mysql,vscode" />
-</div>
+Libraries & Tools: NumPy · Pandas · Matplotlib · Scikit-learn · TensorFlow · LangChain · ChromaDB · Ollama · Git · GitHub · Jupyter Notebook
 
+Core CS: Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks
+
+<div align="center"> <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,html,css,react,nodejs,express,fastapi,mongodb,mysql,numpy,pandas,tensorflow,git,github" /> </div> <br/>
+📜 Certifications
+AWS Academy Graduate: Machine Learning Foundations (Training Badge), October 2026
+Introduction to Machine Learning, NPTEL (IIT Kharagpur), September 2026
+Python for Data Science, NPTEL (IIT Madras), May 2026
+SQL Foundations, Microsoft (Coursera), October 2026
+Fundamentals of Building AI Agents, IBM (Coursera), September 2026
+Programming Fundamentals Using Python, Infosys Springboard, December 2025
+Database Management System, Infosys Springboard, December 2025
 <br/>
-
-## ✨ Let's Connect
-
-<div align="center">
-<a href="https://www.linkedin.com/in/pragya-priya-sahoo-914620337/"><img src="https://img.shields.io/badge/LinkedIn-D291BC?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:pragyapriyasahoo10@gmail.com"><img src="https://img.shields.io/badge/Email-C9A0FF?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</div>
-
-<div align="center">
-<br/>
-<i>Pink laptop cover, ruthless code reviews. 🎀</i>
-<br/><br/>
-
-</div>
+✨ Let's Connect
+<div align="center"> <a href="https://www.linkedin.com/in/pragya-priya-sahoo-914620337/"><img src="https://img.shields.io/badge/LinkedIn-D291BC?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="mailto:pragyapriyasahoo@gmail.com"><img src="https://img.shields.io/badge/Email-C9A0FF?style=for-the-badge&logo=gmail&logoColor=white"/></a> </div> <div align="center"> <br/> <i>Always building something new. 🎀</i> <br/><br/> </div>
