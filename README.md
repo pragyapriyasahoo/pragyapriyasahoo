@@ -10,15 +10,11 @@
 
 <br/>
 
-## 🎀 My Story
+## 🎀 About Me
 
-It started with a simple question: *how can technology make life easier for the people who need help the most?*
+Computer Science undergraduate with hands-on experience and knowledge in Artificial Intelligence, Machine Learning, NLP, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG). Currently working as an **AI Engineer at VOIKES Technologies Pvt. Ltd.** 🌸
 
-That question took me from classrooms at PSIT Kanpur to the world of AI. Today I'm a Computer Science undergraduate and an **AI Engineer at VOIKES Technologies Pvt. Ltd.**, where I help build LLM-powered conversational systems and RAG pipelines for an AI healthcare product and its web portal.
-
-Along the way, I've learned that the best projects come from taking an idea all the way through: designing the pipeline, building the backend, testing with real people, and learning from every step. Some of those projects have been patented, featured in newspapers, and tested with a local NGO. Others taught me something far more valuable.
-
-I'm now looking for a real-world industry role where I can keep building AI that is useful, reliable, and kind. 🌸
+Seeking opportunities to apply technical knowledge, contribute to real-world industry projects, and develop scalable AI-driven solutions while gaining practical industry experience.
 
 <br/>
 
